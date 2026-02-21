@@ -1,4 +1,4 @@
-f=open("turkmenistan.txt",'r',encoding='utf-8')
+f=open("turkmenistan.txt",'r',encoding='utf-8')                YELİZ KILINÇ
 print(f.read())
 with open("turkmenistan.txt","w")as f:
     ##f.write("nasiba")
@@ -13203,4 +13203,5 @@ for bilgi in bilgiler:
     except:
         pass
 print(sayac)
+
 ----------------------------------------------------------------------------------------------------------------------
